@@ -48,7 +48,7 @@ An advanced paginated DataTable built using **React, TypeScript, and PrimeReact*
 Clone the repository:
 
 ```bash
-[git clone https://github.com/Mdirfan0786/artwork.git](https://github.com/Mdirfan0786/ArtWork.git)
+git clone https://github.com/Mdirfan0786/ArtWork.git
 cd artwork
 ```
 
