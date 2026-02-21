@@ -10,6 +10,12 @@ An advanced paginated DataTable built using **React, TypeScript, and PrimeReact*
 
 ---
 
+## 🌐 Live Demo:
+
+https://artwork-table-codecreafter.netlify.app/
+
+---
+
 ## 🚀 Features
 
 ✅ Lazy loading with pagination  
@@ -18,7 +24,7 @@ An advanced paginated DataTable built using **React, TypeScript, and PrimeReact*
 ✅ Smart Select-All (only affects current page)  
 ✅ Real-time selected rows counter  
 ✅ Clean UI using PrimeReact  
-✅ Type-safe implementation with TypeScript  
+✅ Type-safe implementation with TypeScript
 
 ---
 
