@@ -97,3 +97,13 @@ This project demonstrates advanced state management, controlled selection logic,
 ## 👨‍💻 Author
 
 MD IRFAN
+
+📬 Contact
+
+If you want to connect or collaborate with me:
+
+GitHub: https://github.com/Mdirfan0786
+
+Portfolio: https://apna-portfolio-drab.vercel.app/
+
+⭐ If you like this project, please consider giving it a star on GitHub!
